@@ -1,4 +1,4 @@
-# MSPA: Morpho-Spectral Projection Analysis for Plant Spectroscopy
+# MSPA: Morpho-Spectral Projection Analysis
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.24599-b31b1b.svg)](https://arxiv.org/abs/2611.24599)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23890723.svg)](https://doi.org/10.5281/zenodo.23890723)
