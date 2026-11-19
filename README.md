@@ -1,9 +1,13 @@
 # MSPA: Morpho-Spectral Projection Analysis for Plant Spectroscopy
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb))
+[![arXiv](https://img.shields.io/badge/arXiv-2611.24599-b31b1b.svg)](https://arxiv.org/abs/2611.24599)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23890723.svg)](https://doi.org/10.5281/zenodo.23890723)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![scikit-learn compatible](https://img.shields.io/badge/scikit--learn-compatible-orange.svg)](https://scikit-learn.org/)
+
+> **Preprint Available:** Read the full paper on arXiv — [**Morpho-Spectral Projection Analysis (MSPA) for Plant Spectroscopy**](https://arxiv.org/abs/2611.24599) ([PDF](https://arxiv.org/pdf/2611.24599)).
 
 **Morpho-Spectral Projection Analysis (`MSPA`)** is a supervised dimensionality reduction operator formulated specifically for **plant reflectance spectroscopy** across the **Visible, Near-Infrared, and Shortwave Infrared (VNIR–SWIR, 350–2500 nm)** domain ($\mathcal{T}_{\text{MSPA}}: \mathbb{R}^D \to \mathbb{R}^K$).
 
@@ -89,7 +93,7 @@ To capture global cross-wavelength interactions where signatures diverge across 
 
 $$\tilde{\omega}_q = \sqrt{\frac{\text{Std}_{c}(\mu_{c,q})}{\frac{1}{C}\sum_{c=1}^{C} \sigma_{c,q} + \delta}}, \qquad \mathbf{H} = \tilde{\mathbf{M}} \, \text{diag}(\omega_1, \dots, \omega_{3D})$$
 
-After orthogonal SVD compression of $`\mathbf{H}`$ into $`\mathbf{U}`$, canonical discriminant directions $`\mathbf{w}`$ are extracted via analytical Ledoit–Wolf covariance shrinkage ($`\gamma = 0.35`$):
+After orthogonal SVD compression of $`\mathbf{H}`$ into $`\mathbf{U}`$, canonical discriminant directions $`\mathbf{w}`$ are extracted via trace-normalized isotropic covariance shrinkage ($`\gamma = 0.35`$):
 
 $$\mathbf{\Sigma}_W^{(\gamma)} = (1 - \gamma)\mathbf{S}_W + \gamma \frac{\text{Tr}(\mathbf{S}_W)}{P}\mathbf{I}_P, \qquad \mathbf{\Sigma}_B \mathbf{w} = \Lambda \mathbf{\Sigma}_W^{(\gamma)} \mathbf{w}$$
 
@@ -252,7 +256,7 @@ print("VNIR active valleys:", [v[0] for v in mspa_vnir.active_valleys_])
 | `wavelengths` | `array-like` or `None` | `None` | Wavelengths (in nm, within $350\text{--}2500\text{ nm}$) corresponding to columns of `X`. Auto-parsed if `X` is a `DataFrame`. |
 | `sg_window` | `int` | `11` | Window length for analytical local least-squares Savitzky–Golay 1st and 2nd derivative estimation. |
 | `sg_poly` | `int` | `2` | Polynomial order for Savitzky–Golay derivative estimation. |
-| `shrinkage` | `float` | `0.35` | Analytical Ledoit–Wolf covariance shrinkage coefficient $\gamma \in (0, 1)$ in Module 3. |
+| `shrinkage` | `float` | `0.35` | Trace-normalized isotropic covariance shrinkage coefficient $\gamma \in (0, 1]$ in Module 3. |
 | `random_state` | `int` | `42` | Random seed for deterministic orientation. |
 | `n_components_` | `int` *(fitted)* | — | Effective number of retained morpho-spectral variables after fitting. |
 | `feature_names_out_` | `ndarray` *(fitted)* | — | Array of semantic variable names (`MSPA_BIO_*`, `MSPA_WIN_*`, `MSPA_CAN_*`). |
@@ -264,15 +268,15 @@ print("VNIR active valleys:", [v[0] for v in mspa_vnir.active_valleys_])
 
 ## Citation
 
-If you use `MSPA` in your research, please cite the Zenodo archive:
+If you use `MSPA` in your research, please cite our preprint:
 
 ```bibtex
-@software{Osco2026MSPA,
-  author    = {Osco, Lucas Prado and Silva, Marcelo Santos da and Silva, Filipe Vieira and Zhao, Liang and Ramos, Ana Paula Marques and Ferreira, Ednaldo Jos{\'e} and Bendahan, Amaury Burlamaqui and Jorge, Lucio Andr{\'e} de Castro},
-  title     = {Morpho-Spectral Projection Analysis ({MSPA}) for Plant Spectroscopy},
-  year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23890723},
-  url       = {https://doi.org/10.5281/zenodo.23890723}
+@misc{MSPA2026,
+      title={Morpho-Spectral Projection Analysis (MSPA) for Plant Spectroscopy}, 
+      author={Lucas Prado Osco and Marcelo Santos da Silva and Filipe Vieira Silva and Liang Zhao and Ana Paula Marques Ramos and Ednaldo Jose Ferreira and Roberto Dantas de Medeiros and Amaury Burlamaqui Bendahan and Lucio Andre de Castro Jorge},
+      year={2026},
+      eprint={2611.24599},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={[https://arxiv.org/abs/2611.24599](https://arxiv.org/abs/2611.24599)}, 
 }
-```
