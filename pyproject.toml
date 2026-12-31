@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mspa-spectroscopy"
-version = "1.0.0"
-description = "Morpho-Spectral Projection Analysis (MSPA): Supervised Dimensionality Reduction for Reflectance and Absorbance Spectroscopy"
+version = "2.0.0"
+description = "Morpho-Spectral Projection Analysis (MSPA & MSPA-Image): Physics-Informed Dimensionality Reduction for Spectroscopy and Hyperspectral Imagery"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
@@ -19,5 +19,11 @@ dependencies = [
     "pandas>=1.5"
 ]
 
+[project.optional-dependencies]
+gis = ["rasterio"]
+
+[project.urls]
+Repository = "https://github.com/Lucas-Osco/mspa"
+
 [tool.setuptools]
-py-modules = ["mspa"]
+py-modules = ["mspa", "mspa_image"]
