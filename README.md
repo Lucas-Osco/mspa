@@ -190,12 +190,6 @@ If you use `MSPA` or `MSPA-Image` in your research, please cite the correspondin
 
 ```bibtex
 @misc{mspa-image,
-  title  = {Morpho-Spectral Projection Analysis (MSPA-Image): Physics-Informed Dimensionality Reduction for Hyperspectral Land-Cover and Vegetation Mapping},
-  author = {Lucas Prado Osco and Marcelo Santos da Silva and Liang Zhao and Ana Paula Marques Ramos and Ednaldo Jos{\'e} Ferreira and Amaury Burlamaqui Bendahan and Lucio Andr{\'e} de Castro Jorge},
-  year   = {2027},
-  note   = {Submitted manuscript; arXiv preprint forthcoming.}
-}
-@misc{mspa-image,
   title         = {Morpho-Spectral Projection Analysis (MSPA-Image): Physics-Informed Dimensionality Reduction for Hyperspectral Land-Cover and Vegetation Mapping},
   author        = {Lucas Prado Osco and Marcelo Santos da Silva and Liang Zhao and Ana Paula Marques Ramos and Ednaldo Jos{\'e} Ferreira and Amaury Burlamaqui Bendahan and Lucio Andr{\'e} de Castro Jorge},
   year          = {2027},
