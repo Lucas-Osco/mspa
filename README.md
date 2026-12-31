@@ -2,7 +2,6 @@
 
 [![arXiv (1D MSPA)](https://img.shields.io/badge/arXiv-2611.24599-b31b1b.svg)](https://arxiv.org/abs/2611.24599)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23890723.svg)](https://doi.org/10.5281/zenodo.23890723)
-[![Colab 1D](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![scikit-learn compatible](https://img.shields.io/badge/scikit--learn-compatible-orange.svg)](https://scikit-learn.org/)
