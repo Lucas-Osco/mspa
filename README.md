@@ -41,7 +41,7 @@ Both operators adapt automatically to sensor spectral coverage (VNIR-only or VNI
 Install directly from GitHub:
 
 ```bash
-pip install git+[https://github.com/Lucas-Osco/mspa.git](https://github.com/Lucas-Osco/mspa.git)
+pip install git+https://github.com/Lucas-Osco/mspa.git
 ```
 
 For georeferenced GeoTIFF export in `MSPAImage`, also install `rasterio`:
