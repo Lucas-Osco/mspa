@@ -30,7 +30,7 @@ Test both operators directly in your browser without local installation:
 | Operator | File | Input | Best Suited For | Paper |
 | :--- | :--- | :--- | :--- | :--- |
 | **`MSPA`** | [`mspa.py`](mspa.py) | 1D spectra `(N, D)` | Proximal leaf/canopy spectroscopy, `scikit-learn` pipelines, Tabular Foundation Models | [arXiv:2611.24599](https://arxiv.org/abs/2611.24599) |
-| **`MSPAImage`** | [`mspa_image.py`](mspa_image.py) | Image cubes `(H, W, D)` or `(N, D)` | UAV, airborne, and orbital HSI classification, PyTorch/DL front-ends, dense segmentation, GIS GeoTIFF export | Preprint coming soon *(submitted to ISPRS JPRS)* |
+| **`MSPAImage`** | [`mspa_image.py`](mspa_image.py) | Image cubes `(H, W, D)` or `(N, D)` | UAV, airborne, and orbital HSI classification, PyTorch/DL front-ends, dense segmentation, GIS GeoTIFF export | Preprint coming soon |
 
 Both operators adapt automatically to sensor spectral coverage (VNIR-only or VNIR–SWIR) and detect excised atmospheric water-vapor gaps directly from the wavelength vector.
 
@@ -193,7 +193,7 @@ If you use `MSPA` or `MSPA-Image` in your research, please cite the correspondin
   title  = {Morpho-Spectral Projection Analysis (MSPA-Image): Physics-Informed Dimensionality Reduction for Hyperspectral Land-Cover and Vegetation Mapping},
   author = {Lucas Prado Osco and Marcelo Santos da Silva and Liang Zhao and Ana Paula Marques Ramos and Ednaldo Jos{\'e} Ferreira and Amaury Burlamaqui Bendahan and Lucio Andr{\'e} de Castro Jorge},
   year   = {2027},
-  note   = {Submitted manuscript; arXiv preprint forthcoming. Code: [https://github.com/Lucas-Osco/mspa](https://github.com/Lucas-Osco/mspa)}
+  note   = {Submitted manuscript; arXiv preprint forthcoming.}
 }
 ```
 
