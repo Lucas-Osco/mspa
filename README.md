@@ -177,7 +177,7 @@ print(df_mspa.columns[:5].tolist())
 If you use `MSPA` or `MSPA-Image` in your research, please cite the corresponding paper:
 
 ```bibtex
-@misc{osco2026mspa,
+@misc{mspa,
   title         = {Morpho-Spectral Projection Analysis (MSPA) for Plant Spectroscopy},
   author        = {Lucas Prado Osco and Marcelo Santos da Silva and Filipe Vieira Silva and Liang Zhao and Ana Paula Marques Ramos and Ednaldo Jos{\'e} Ferreira and Roberto Dantas de Medeiros and Amaury Burlamaqui Bendahan and Lucio Andr{\'e} de Castro Jorge},
   year          = {2026},
@@ -189,10 +189,10 @@ If you use `MSPA` or `MSPA-Image` in your research, please cite the correspondin
 ```
 
 ```bibtex
-@misc{osco2026mspaimage,
+@misc{mspa-image,
   title  = {Morpho-Spectral Projection Analysis (MSPA-Image): Physics-Informed Dimensionality Reduction for Hyperspectral Land-Cover and Vegetation Mapping},
   author = {Lucas Prado Osco and Marcelo Santos da Silva and Liang Zhao and Ana Paula Marques Ramos and Ednaldo Jos{\'e} Ferreira and Amaury Burlamaqui Bendahan and Lucio Andr{\'e} de Castro Jorge},
-  year   = {2026},
+  year   = {2027},
   note   = {Submitted manuscript; arXiv preprint forthcoming. Code: [https://github.com/Lucas-Osco/mspa](https://github.com/Lucas-Osco/mspa)}
 }
 ```
