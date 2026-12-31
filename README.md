@@ -2,7 +2,7 @@
 
 [![arXiv (1D MSPA)](https://img.shields.io/badge/arXiv-2611.24599-b31b1b.svg)](https://arxiv.org/abs/2611.24599)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23890723.svg)](https://doi.org/10.5281/zenodo.23890723)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb)
+[![Colab 1D](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![scikit-learn compatible](https://img.shields.io/badge/scikit--learn-compatible-orange.svg)](https://scikit-learn.org/)
@@ -17,12 +17,21 @@ Standard dimensionality reduction methods (`PCA`, `MNF`, `PLS-DA`, `mRMR`) are *
 
 ---
 
+## Interactive Google Colab Demos
+
+Test both operators directly in your browser without local installation:
+
+* **1D Plant Spectroscopy (`MSPA`):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb) **[Launch `MSPA_Colab_Tutorial.ipynb`](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb)** — Foliar reflectance spectra, permutation-invariance test, structure loadings, Kneedle `auto` mode, and CV ablation.
+* **3D Hyperspectral Imagery (`MSPAImage`):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Image_Colab_Tutorial.ipynb) **[Launch `MSPA_Image_Colab_Tutorial.ipynb`](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Image_Colab_Tutorial.ipynb)** — Public AVIRIS hyperspectral cube, spatially disjoint blocks, 16-channel visual anatomy, `MSPA-Image` vs. `PCA` coherence, classification maps, and GeoTIFF export.
+
+---
+
 ## Operators at a Glance
 
 | Operator | File | Input | Best Suited For | Paper |
 | :--- | :--- | :--- | :--- | :--- |
 | **`MSPA`** | [`mspa.py`](mspa.py) | 1D spectra `(N, D)` | Proximal leaf/canopy spectroscopy, `scikit-learn` pipelines, Tabular Foundation Models | [arXiv:2611.24599](https://arxiv.org/abs/2611.24599) |
-| **`MSPAImage`** | [`mspa_image.py`](mspa_image.py) | Image cubes `(H, W, D)` or `(N, D)` | UAV, airborne, and orbital HSI classification, PyTorch/DL front-ends, dense segmentation, GIS GeoTIFF export | Preprint coming soon |
+| **`MSPAImage`** | [`mspa_image.py`](mspa_image.py) | Image cubes `(H, W, D)` or `(N, D)` | UAV, airborne, and orbital HSI classification, PyTorch/DL front-ends, dense segmentation, GIS GeoTIFF export | Preprint coming soon *(submitted to ISPRS JPRS)* |
 
 Both operators adapt automatically to sensor spectral coverage (VNIR-only or VNIR–SWIR) and detect excised atmospheric water-vapor gaps directly from the wavelength vector.
 
@@ -121,9 +130,6 @@ mspa.transform_geotiff(
 
 ## Quick Start: `MSPA` (1D Proximal Plant Spectroscopy)
 
-Try the 1D operator directly in your browser with our interactive notebook:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lucas-Osco/mspa/blob/main/MSPA_Colab_Tutorial.ipynb)
-
 ```python
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
@@ -187,7 +193,7 @@ If you use `MSPA` or `MSPA-Image` in your research, please cite the correspondin
 @misc{osco2026mspaimage,
   title  = {Morpho-Spectral Projection Analysis (MSPA-Image): Physics-Informed Dimensionality Reduction for Hyperspectral Land-Cover and Vegetation Mapping},
   author = {Lucas Prado Osco and Marcelo Santos da Silva and Liang Zhao and Ana Paula Marques Ramos and Ednaldo Jos{\'e} Ferreira and Amaury Burlamaqui Bendahan and Lucio Andr{\'e} de Castro Jorge},
-  year   = {2027},
+  year   = {2026},
   note   = {Submitted manuscript; arXiv preprint forthcoming. Code: [https://github.com/Lucas-Osco/mspa](https://github.com/Lucas-Osco/mspa)}
 }
 ```
